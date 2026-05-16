@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arc-sandbox"
+version = "0.1.0"
+description = "Local ARC-AGI-3-style interactive puzzle sandbox. Drop an agent into a colored grid with no instructions, hidden mechanics, and score-delta feedback."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [
+    { name = "3rdEyeVisuals" },
+]
+keywords = ["arc-agi", "arc-prize", "reinforcement-learning", "puzzles", "benchmark", "agent", "exploration"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/3rdEyeVisuals/arc-sandbox"
+Issues = "https://github.com/3rdEyeVisuals/arc-sandbox/issues"
+
+[tool.setuptools.packages.find]
+include = ["arc_sandbox*"]
+exclude = ["tests*", "examples*"]

@@ -1,0 +1,23 @@
+# Cross-platform line endings: always LF in the repo, regardless of OS.
+* text=auto eol=lf
+
+# Python source
+*.py text eol=lf
+
+# Docs / config
+*.md text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.cfg text eol=lf
+
+# Shell / batch
+*.sh text eol=lf
+*.bat text eol=crlf
+
+# Binary types (just in case anyone adds them)
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
